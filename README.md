@@ -1,3 +1,7 @@
+[![make.fun bounty](https://make.fun/badge/u-vinzsenzo-hourly-solana-trading-5475075b.svg)](https://make.fun/bounty/u-vinzsenzo-hourly-solana-trading-5475075b)
+[![rank](https://make.fun/badge/u-vinzsenzo-hourly-solana-trading-5475075b/pimeen-cloud/ol-solhourly-entry/rank.svg)](https://make.fun/bounty/u-vinzsenzo-hourly-solana-trading-5475075b/leaderboard)
+[![reward](https://make.fun/badge/u-vinzsenzo-hourly-solana-trading-5475075b/pimeen-cloud/ol-solhourly-entry/reward.svg)](https://make.fun/bounty/u-vinzsenzo-hourly-solana-trading-5475075b)
+
 # Hourly Solana Trading Bot
 
 An automated hourly trading bot for the make.fun "Hourly Solana Trading Bot
